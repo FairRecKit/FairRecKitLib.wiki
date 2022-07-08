@@ -62,5 +62,5 @@ The parameter for the *@K metrics is the value for K and is optional. This will 
 Metrics that measure accuracy, *@K metrics and MRR, are **only available for recommendations**.
 
 ## Subgroups (Filtering)
-It is possible to only calculate metrics for a subgroup of the results (e.g. you only want to know how well it performed for female users). This can be done by adding configuration lines to filter the data. More detailed explanation about filtering in general is available on the [data pipeline page](https://github.com/TheMinefreak23/fairreckitlib/wiki/Running-the-Data-Pipeline#filtering).
+It is possible to only calculate metrics for a subgroup of the results (e.g. you only want to know how well it performed for female users). This can be done by adding configuration lines to filter the data. More detailed explanation about filtering in general is available on the [data pipeline page](https://github.com/FairRecKit/FairRecKitLib/wiki/Running-the-Data-Pipeline#filtering).
 The only difference here is that the filtering `subset` line needs to be preceded by `subgroup` and the name of the dataset.

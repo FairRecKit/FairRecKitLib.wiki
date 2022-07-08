@@ -1,4 +1,4 @@
-If you want to run experiments, you will need datasets. We have made use of a couple of datasets which are publicly available to test our library with. More information about this is also available in the documentation on the repo of our accompanying app: [FairRecKit app](https://github.com/TheMinefreak23/fair-rec-kit-app)
+If you want to run experiments, you will need datasets. We have made use of a couple of datasets which are publicly available to test our library with. More information about this is also available in the documentation on the repo of our accompanying app: [FairRecKit app](https://github.com/FairRecKit/FairRecKitApp)
 
 With dataset we mean a set of multiple files which contain different information, e.g. a file containing user-item ratings, user info, item info, artist info, etc. We have made use of MovieLens and LastFM datasets, containing data related to movies and music, with explicit and implicit ratings respectively. 
 
@@ -16,13 +16,13 @@ The following section will describe how to use the sets listed above, but also a
 An important thing to note: the lib supports accessing tables dynamically based on the keys of a dataset matrix. However, as of now, only tables that have a direct one-to-one relation between keys are supported. This means that it is not possible to dynamically link between tables using foreign keys that have (indirect) one-to-one relations.
 
 ## Processor
-The processer (template) does 3 things:
+The processor (template) does 3 things:
 1. Process event tables to a `List[DatasetTableConfig]`
 2. Process matrices to a `List[DatasetMatrixConfig]`
 3. Process tables to a `List[DatasetTableConfig]`
 
 In order for the template to succeed, at least one configuration from steps 1 and 2 combined needs to succeed. The reason for this is that you will need at least one matrix in order for it to be used in an experiment. If this fails but an event table succeeds, it is possible to generate your own matrices.
-Processors are dynamically inferred in the `DataRegistry` by scanning the data directory of the registry for the following keywords in the sub-directories: `ML-100K`, `ML-25M`, `LFM-360K`, `LFM-1B`, `LFM-2B`. In turn, this runs the processor automatically when no configuration file can be found. This only needs to happen once, as long as the configuration file exists.
+Processors are dynamically inferred in the `DataRegistry` by scanning the data directory of the registry for the following keywords in the sub-directories: `ML-100K`, `ML-25M`, `LFM-360K`, `LFM-1b`, `LFM-2b`. In turn, this runs the processor automatically when no configuration file can be found. This only needs to happen once, as long as the configuration file exists.
 The difference between step 1 and 3 is that in step 1 the tables are user events, which can be used to generate another matrix by counting the amount of times a specific user-item event has happened for each user; whereas the tables in step 3 are available for all the matrices in the dataset to get extra information from (and also to generate the previously mentioned matrix).
 
 ## DatasetTableConfig
@@ -33,7 +33,7 @@ columns: List[str]                      individual column names that are accessi
 num_records: int                        needs to be > 0 to succeed (obviously as otherwise the table is empty).
 file: DatasetFileConfig
 ```
-The table configuration is expected to be structered as: `primary_key + columns + foreign_keys`. Any entries in the `foreign_keys` that are already present in the `primary_keys` are neglected.
+The table configuration is expected to be structured as: `primary_key + columns + foreign_keys`. Any entries in the `foreign_keys` that are already present in the `primary_keys` are neglected.
 
 An example of what the configuration could look like:
 ```
