@@ -13,4 +13,4 @@ Vito Walter Anelli and Alejandro Bellogín and Antonio Ferrara and Daniele Malit
 Elliot: a Comprehensive and Rigorous Framework for Reproducible Recommender Systems Evaluation.
 SIGIR ‘21: Proceedings of the 44rd International ACM SIGIR Conference on Research and Development in Information Retrieval.
 
-*The goal of the FairRecKit was to run a multitude of approaches on very large datasets and make the code modular for future extensions. Since Elliot is a full package that works best with smaller datasets, we decided to use other libraries instead to accomplish our goal. For anyone who would still like to use Elliot, the code remains in the library [FairRecKitLib](https://github.com/FairRecKit/FairRecKitLib).
+*The goal of [FairRecKit](https://github.com/FairRecKit/) was to run a multitude of approaches on very large datasets and make the code modular for future extensions. Since Elliot is a full package that works best with smaller datasets, we decided to use other libraries instead to accomplish our goal. For anyone who would still like to use Elliot, the code remains in the library [FairRecKitLib](https://github.com/FairRecKit/FairRecKitLib).
