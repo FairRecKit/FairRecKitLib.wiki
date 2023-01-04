@@ -1,6 +1,6 @@
 Welcome to the FairRecKitLib wiki!
 
-This is the documentation for the FairRecKit library, which accompanies the [FairRecKit app](https://github.com/FairRecKit/FairRecKitApp), but can also be used independently. This wiki contains the information you need to use this library yourself and expand it with your own code. If any information is missing, or you need help understanding something, please contact us!
+This is the documentation for the FairRecKit library, which accompanies the [FairRecKitApp](https://github.com/FairRecKit/FairRecKitApp), but can also be used independently. This wiki contains the information you need to use this library yourself and expand it with your own code. If any information is missing, or you need help understanding something, please contact us!
 
 The libraries that inspired the development of FairRecKit and are integrated are teh following:
 * [Implicit](https://implicit.readthedocs.io/en/latest/index.html) for recommender approaches.
